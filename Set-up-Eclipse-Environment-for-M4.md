@@ -4,6 +4,10 @@
 
 Follow Working with Cortex-M4 on i.MX6 SoloX
 
+Download BSP from NXP, choose Arm-GCC compiler
+
+https://www.nxp.com/support/developer-resources/run-time-software/i.mx-developer-resources/i.mx-software-and-development-tool:IMX_SW
+
 At the define symbol step, add symbol CPU_MIMX8MQ6DVAJZ instead ..SoloX
 
 Source folder needed 
