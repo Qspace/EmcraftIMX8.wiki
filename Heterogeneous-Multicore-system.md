@@ -12,15 +12,22 @@ memory space
 Resource domain subsystem has the following features:
 • Assignment of cores, bus masters, peripherals, and memory regions to a resource
 domain
+
 • Fixed memory resolution of 128 Bytes for small address spaces and 4 KB for large
 address spaces
+
 • Four resource domain identifiers
+
 • Memory read/write access controls for each resource domain and region
+
 • Optional semaphore-based, hardware-enforced exclusive access of shared peripherals
 to a resource domain
+
 • Prioritized access permissions for overlapping memory regions
+
 • Automatic restoration of resource domain access permissions to memory regions in
 the power-down domain
+
 
 RDC provides semaphore mechanism for safe sharing and isolate resource
 
