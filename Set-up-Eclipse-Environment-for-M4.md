@@ -44,3 +44,5 @@ Patch JLink_debugger download from NXP
 Choose JLink script file download from NXP
 
 C:\Users\qsbk0\Downloads\EmcraftIMX8\NXP\iar_segger_support_patch_imx8\JLink_V633d\JLink_V633d\Devices\NXP\iMX8M
+
+Choose RAM application at start up
